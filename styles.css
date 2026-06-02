@@ -1,0 +1,36 @@
+body{
+  background-color: grey;
+  text-align: center;
+  
+}
+.container{
+  display: inline-block;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  padding-right: 50px;
+}
+
+.todo-list{
+  display: inline-block;
+  list-style-position: inside;
+  text-align: left;
+}
+a{
+  color: blue;
+}
+a:link{
+  color:blue;
+}
+a:visited{
+  color: purple;
+}
+a:hover{
+  color: red;
+}
+a:active{
+  color: pink;
+}
+a:focus{
+  outline: 2px solid black;
+}
